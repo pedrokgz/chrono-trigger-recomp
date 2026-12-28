@@ -153,17 +153,15 @@ Play Protect avisar que o app nao foi verificado, toque em "Mais detalhes" e
 
 ## Versionamento e publicacao
 
-O `.gitignore` ja bloqueia ROMs/saves (`app/assets/`), bibliotecas e objetos
-(`native/`, `build/`, `*.so`), APKs e keystores. Para publicar em um repositorio
-vazio no GitHub:
+Repositorio oficial: <https://github.com/pedrokgz/chrono-trigger-recomp>
+
+O `.gitignore` bloqueia ROMs/saves (`app/assets/`), bibliotecas e objetos
+(`native/`, `build/`, `*.so`), APKs e keystores. Para enviar alteracoes:
 
 ```powershell
-git init
 git add .
-git commit -m "Chrono Trigger Mobile: app Android com logo e controles de toque"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/chrono-trigger-mobile.git
-git push -u origin main
+git commit -m "Descricao da alteracao"
+git push
 ```
 
 ## Creditos e licenca
