@@ -1,0 +1,27 @@
+# Saidas de build
+build/
+*.apk
+*.aab
+*.idsig
+
+# Bibliotecas nativas e objetos (gerados por scripts/build_core.ps1)
+native/
+obj/
+*.so
+*.o
+
+# Conteudo protegido por direitos autorais / pessoal (ROMs, saves)
+app/assets/*
+!app/assets/README.md
+
+# Chaves de assinatura (NUNCA versionar)
+*.keystore
+*.jks
+keystore/
+
+# IDE / sistema
+.idea/
+*.iml
+.vscode/
+Thumbs.db
+Desktop.ini
