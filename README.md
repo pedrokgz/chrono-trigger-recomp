@@ -1,6 +1,5 @@
 # 🕒 Chrono Trigger - Recomp (PC & Android)
 
-![Chrono Trigger Banner](https://raw.githubusercontent.com/pedrokgz/chrono-trigger-recomp/main/banner.png) *(Opcional: Adicione um banner aqui)*
 
 Uma versão definitiva e aprimorada de **Chrono Trigger** para hardware moderno. Este projeto oferece uma experiência "plug-and-play" tanto para Windows quanto para Android, com tradução integral para Português (Brasil), suporte a shaders avançados e interface de configuração dedicada.
 
